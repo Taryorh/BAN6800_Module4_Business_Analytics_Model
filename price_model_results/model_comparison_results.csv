@@ -1,0 +1,4 @@
+,train_rmse,test_rmse,train_mae,test_mae,train_r2,test_r2,training_time,test_mape,rmse_pct
+Linear Regression,92.76,95.28,62.62,63.68,0.48,0.47,0.03,32.36,48.41
+Random Forest,36.63,74.73,21.41,45.79,0.92,0.68,1.17,23.27,37.97
+XGBoost,48.6,72.11,32.48,45.13,0.86,0.7,0.22,22.93,36.64

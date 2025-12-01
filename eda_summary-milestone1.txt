@@ -1,0 +1,19 @@
+AIRBNB BOSTON & SEATTLE - EDA SUMMARY
+================================================================================
+
+Analysis Date: 2025-11-25
+
+KEY METRICS:
+  Total Listings: 9,562
+  Boston: 3,447
+  Seattle: 6,115
+  Median Price: $162.00
+  Data Quality Score: 94.12%
+
+
+KEY INSIGHTS:
+  1. PRICING: Seattle median ($148.00) is 27.5% lower than Boston ($204.00)
+  2. PROPERTY MIX: Entire home/apt properties dominate at 79.8% of all listings
+  3. HOST PROFILE: 68.3% of listings are from multi-property hosts
+  4. AVAILABILITY: 64.8% of listings are available >180 days/year
+  5. PRICE RANGE: $108.25 (Q1) - $245.00 (Q3)
